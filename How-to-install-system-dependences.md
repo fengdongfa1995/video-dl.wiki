@@ -14,7 +14,7 @@ sudo apt install ffmpeg python3
 ### `ffmpeg`
 Visit [ffmpeg's official website](https://ffmpeg.org/download.html#build-windows) and download a zip file named like `ffmpeg-*.zip`, 
 unzip it into a directory and add this directory into your system's PATH. 
-Enter `ffmpeg` into your command line tool or Windows PowerShell, if there are something meaningful prints on your screen, then job done.
+Enter `ffmpeg` into your command line tool or Windows PowerShell, if there are something meaningful prints on your screen, then job done!
 
 ### `python3`
 Visit [Python's official website](https://www.python.org/downloads/), download the lastest version of `python3` and double click the `python-3.*.*-amd64.exe` to install.

@@ -3,3 +3,6 @@
 
 ## Prerequisites
 [Install system dependences](https://github.com/fengdongfa1995/video-dl/wiki/How-to-install-system-dependences)
+
+## Technical details
+- [ixigua.com]()
